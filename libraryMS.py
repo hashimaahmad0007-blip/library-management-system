@@ -1,6 +1,6 @@
-""""
+"""
 library-management-system
-""""
+"""
 import tkinter as tk
 from tkinter import ttk, messagebox
 import sqlite3
